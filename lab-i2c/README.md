@@ -60,7 +60,7 @@ At this point, your breadboard may be quite crowded.  We suggest placing the EEP
 
 [Read the datasheet](https://ece362-purdue.github.io/proton-labs/assets/kit-components/24AA32AF.pdf) for the EEPROM, and wire up the chip to your Proton board as follows:
 
-- Connect the A2, A1, A0 pins such that the I<sup>2</sup>C address of the EEPROM is 0b111.  A2 is the most significant bit.
+- Connect the A2, A1, A0 pins such that the I<sup>2</sup>C address of the EEPROM is 0b000.  A2 is the most significant bit.
 - Connect the VCC pin to 3.3V.
 - Connect the GND pin to GND.
 - Connect the SDA pin to the I2C1 SDA pin on your Proton board.
