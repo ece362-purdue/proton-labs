@@ -78,7 +78,7 @@ TAs in lab monitor this queue and will come to the station number you provide.
 
 In this course, you are required to use `git` to keep track of your code.  When you start work on a lab, you will **fork** a private GitHub template repository that will give you your own private GitHub to work in.  You should work on each lab by **committing and pushing** your work to this repository, allowing you to access it from either your personal machine or a lab machine.  For lab 0, you'll follow these steps:
 
-1. Create your GitHub repository via [Iris](https://engineering.purdue.edu/ece362/iris/).  This requires you to log in with your Purdue username and password.
+1. Create your GitHub repository via Iris.  This requires you to log in with your Purdue username and password.
 2. Once the repository has been made visible to you, open VScode, and [follow these instructions](https://code.visualstudio.com/docs/sourcecontrol/github#_setting-up-a-repository) to clone your newly created lab0 GitHub repository to your computer.  Make sure to select the correct repository - it will have the format `ece362-purdue/ece362-...username`.
 
 ![vscode-git](https://code.visualstudio.com/assets/docs/sourcecontrol/github/github-repo-dropdown.png)

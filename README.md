@@ -2,8 +2,6 @@
 
 Each link below takes you to the README.md file for each lab, so you don't have to click through the folders to find the page.
 
-To obtain code templates for each lab, use [Iris](https://engineering.purdue.edu/ece362/iris/), our replacement for GitHub Classroom.  You will need to log in with your Purdue username and password.
-
 If you are not at Purdue University, contact [the lab coordinator](mailto:niraj@purdue.edu) in charge for access to the code templates.  However, for most people not following the ECE 36200 curriculum, the standard code template below works well enough.
 
 Resources for the Proton board, and other parts used in the kit, can be found [here](https://ece362-purdue.github.io/proton-labs/).
@@ -11,8 +9,6 @@ Resources for the Proton board, and other parts used in the kit, can be found [h
 ## Code Template
 
 If you need a fresh template to start writing your code in for your project, use [this](template.zip).
-
-**For lab experiments below**, obtain access to the code templates via [Iris](https://engineering.purdue.edu/ece362/iris/) - do not use the template above.
 
 ## Lab Experiments
 
